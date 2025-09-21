@@ -1,0 +1,64 @@
+.join
+  margin-bottom: 80px
+
+  // .join__container
+  &__container
+    background: #292F36
+    border-radius: 70px
+    padding-top: 100px
+    padding-bottom: 95px
+
+  // .join__title
+  &__title
+    font-family: 'Lobster', cursive
+    font-weight: 400
+    font-size: 50px
+    line-height: 75px
+    text-align: center
+    letter-spacing: 0.22px
+    color: #FFFFFF
+    margin-bottom: 9px
+
+  // .join__title-text
+  &__title-text
+    font-family: 'Jost', sans-serif
+    font-weight: 400
+    font-size: 22px
+    line-height: 33px
+    text-align: center
+    letter-spacing: 0.22px
+    color: #FFFFFF
+    margin-bottom: 31px
+
+  // .join__btn
+  &__btn
+    color: #fff
+    display: inline-block
+    font-weight: 400
+    font-family: 'Jost', sans-serif
+    font-size: 18px
+    line-height: 27px
+    letter-spacing: 0.72px
+    background-color: #CDA274
+    padding: 22px 67px 22px 34px
+    border-radius: 18px
+    position: relative
+    transition: text-shadow .3s
+    display: block
+    max-width: 255px
+    width: 100%
+    margin: 0 auto
+    &::before
+      content: ""
+      width: 29px
+      height: 36px
+      background-image: url('../images/contact-arrow-black.svg')
+      background-repeat: no-repeat
+      position: absolute
+      background-size: contain
+      right: 20px
+      top: 50%
+      transform: translateY(-50%)
+    @media (any-hover: hover)
+      &:hover
+        text-shadow: 0 0 2vw rgba(255,255,255,.5), 0 0 5vw #09f

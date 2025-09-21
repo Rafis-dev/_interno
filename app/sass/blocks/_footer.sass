@@ -1,0 +1,77 @@
+.footer
+  padding-top: 50px
+  padding-bottom: 50px
+  // .footer__inner
+  &__inner
+    display: flex
+    justify-content: space-between
+    align-items: flex-start
+    flex-wrap: wrap
+    column-gap: 40px
+    row-gap: 50px
+
+  // .footer__logo
+  &__logo
+
+  // .footer__logo-img
+  &__logo-img
+    margin-bottom: 15px
+
+  // .footer__logo-text
+  &__logo-text
+    font-family: 'Jost', sans-serif
+    max-width: 326px
+    width: 100%
+    font-weight: 400
+    font-size: 22px
+    line-height: 33px
+    letter-spacing: 0.22px
+    color: #4D5053
+
+  // .footer__social
+  &__social
+    display: flex
+
+  // .footer__social-item
+  &__social-item
+    &:not(:last-child)
+      margin-right: 40px
+
+  // .footer__social-link
+  &__social-link
+
+  // .footer__social-link-img
+  &__social-link-img
+
+  // .footer__contacts
+  &__contacts
+    max-width: 321px
+    width: 100%
+
+  // .footer__contacts-title
+  &__contacts-title
+    font-family: 'Lobster', cursive
+    font-weight: 400
+    font-size: 25px
+    line-height: 38px
+    letter-spacing: 0.22px
+    color: #292F36
+    margin-bottom: 21px
+
+  // .footer__contacts-address
+  &__contacts-address
+    font-family: 'Jost', sans-serif
+    font-weight: 400
+    font-size: 22px
+    line-height: 33px
+    letter-spacing: 0.22px
+    color: #4D5053
+    margin-bottom: 29px
+
+  // .footer__contacts-email
+  &__contacts-email
+    @extend .footer__contacts-address
+    display: block
+  // .footer__contacs-phone
+  &__contacs-phone
+    @extend .footer__contacts-address
